@@ -1,0 +1,164 @@
+{
+  "furnitures": [
+    {
+      "name": "box",
+      "kind": "Storage box",
+      "x": 579.0180552285476,
+      "y": 384.8258386852962,
+      "items": [
+        {
+          "name": "shampoo",
+          "category": "other",
+          "quantity": 1,
+          "price": "",
+          "notes": "",
+          "purchaseDate": "",
+          "url": "",
+          "photo": "8ae546662f6a479f99a788be1921aa3a.png"
+        },
+        {
+          "name": "cat",
+          "category": "other",
+          "quantity": 1,
+          "price": "",
+          "notes": "",
+          "purchaseDate": "",
+          "url": "",
+          "photo": "71bc79f9b09f4f3ca05e7de621baf966.png"
+        },
+        {
+          "name": "chocolate",
+          "category": "other",
+          "quantity": 1,
+          "price": "",
+          "notes": "",
+          "purchaseDate": "",
+          "url": "",
+          "photo": "c90f91f86cb44fb5a464ff6a92f9c44b.png"
+        },
+        {
+          "name": "camera",
+          "category": "other",
+          "quantity": 1,
+          "price": "100",
+          "notes": "",
+          "purchaseDate": "2026-12-02",
+          "url": "",
+          "photo": "492945ac4934496cb5e1f7e23e13578e.png"
+        }
+      ]
+    },
+    {
+      "name": "bed",
+      "kind": "Bed",
+      "x": 60.32497113163613,
+      "y": 90.43762427445355,
+      "items": [
+        {
+          "name": "newspaper",
+          "category": "other",
+          "quantity": 1,
+          "price": "2",
+          "notes": "",
+          "purchaseDate": "",
+          "url": "",
+          "photo": "b48d01a762bb4c2eb60651688fb6fdba.png"
+        },
+        {
+          "name": "toy",
+          "category": "other",
+          "quantity": 1,
+          "price": "10",
+          "notes": "",
+          "purchaseDate": "2026-12-02",
+          "url": "",
+          "photo": "4530262b7652470cb72297a54400e2b6.png"
+        }
+      ]
+    },
+    {
+      "name": "desk",
+      "kind": "Desk",
+      "x": 72.3932626591697,
+      "y": 437.38142900212654,
+      "items": [
+        {
+          "name": "earphone",
+          "category": "other",
+          "quantity": 1,
+          "price": "110",
+          "notes": "",
+          "purchaseDate": "2026-12-02",
+          "url": "",
+          "photo": "fd6af0ab62d344a28205339d61e364c4.png"
+        },
+        {
+          "name": "pen",
+          "category": "other",
+          "quantity": 1,
+          "price": "20",
+          "notes": "",
+          "purchaseDate": "2026-12-02",
+          "url": "",
+          "photo": "2d3ab9a385884578951cf22fa2b0e2cf.png"
+        }
+      ]
+    },
+    {
+      "name": "Bookshelf",
+      "kind": "Bookshelf",
+      "x": 622.037823004891,
+      "y": 90.89642120350516,
+      "items": [
+        {
+          "name": "sugar",
+          "category": "other",
+          "quantity": 1,
+          "price": "4",
+          "notes": "",
+          "purchaseDate": "2026-12-02",
+          "url": "",
+          "photo": "7191334d3ef540a8994f9fc6f2363000.png"
+        }
+      ]
+    },
+    {
+      "name": "wardrobe",
+      "kind": "Wardrobe",
+      "x": 344.87176072800037,
+      "y": 114.68813980528762,
+      "items": [
+        {
+          "name": "dress",
+          "category": "other",
+          "quantity": 1,
+          "price": "30",
+          "notes": "",
+          "purchaseDate": "2026-12-02",
+          "url": "",
+          "photo": "52c0ccb3d1ac4ff2ace3e86f8852985c.png"
+        },
+        {
+          "name": "sweater",
+          "category": "other",
+          "quantity": 1,
+          "price": "45",
+          "notes": "",
+          "purchaseDate": "2026-12-02",
+          "url": "",
+          "photo": "d83e10b815e444b285afcc3e6b0618d4.png"
+        },
+        {
+          "name": "jaket",
+          "category": "other",
+          "quantity": 1,
+          "price": "60",
+          "notes": "",
+          "purchaseDate": "2026-12-02",
+          "url": "",
+          "photo": "04faa349c1374f4db2ee27706c8feb1e.png"
+        }
+      ]
+    }
+  ]
+}

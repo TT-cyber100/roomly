@@ -1,0 +1,164 @@
+###############################################
+Total Time:  1385 minutes
+###############################################
+
+###############################################
+Date: 18-Nov
+Start Time: 6:28pm
+End Time: 7:44pm
+Duration: 80 minutes
+Description: ideation, writing three classes
+###############################################
+
+###############################################
+Date: 20-Nov
+Start Time: 9:00pm
+End Time: 10:00pm
+Duration: 60 minutes
+Description: Today I started rebuilding my room manager app in cmu_graphics, 
+learned how JSON saving works with toDict() and fromDict(), and wrote the data model up to the Furniture class.
+###############################################
+
+###############################################
+Date: 22-Nov
+Start Time: 1:53pm
+End Time: 4:00pm
+Duration:  120minutes
+Description: Today I finished my app's data layer: I added input checks to the Item class, 
+learned how Decimal compares with int() and float() for prices, fixed bugs in Furniture and Room,
+and wrote and tested search, summary, and JSON save/load.
+###############################################
+
+###############################################
+Date: 23-Nov
+Start Time: 7:49pm
+End Time: 8:30pm
+Duration: 50min
+Description: Today I learned how to use online images in cmu_graphics, 
+understood how hex colors convert to RGB, and rewrote all my app's colors 
+with rgb() to get ready for the start screen.
+###############################################
+
+###############################################
+Date: 23-Nov
+Start Time: 9:00pm
+End Time: 10:00pm
+Duration: 60min
+Description: started the room view, where furniture can be clicked, 
+dragged, and saved using world-to-screen coordinates and a scale that fits the window.
+###############################################
+
+###############################################
+Date: 25-Nov
+Start Time: 11:15am
+End Time: 12:15pm
+Duration: 60min
+Description: complete furniture list and item list 
+change title to ai-generated image
+###############################################
+
+###############################################
+Date: 27-Nov
+Start Time: 7:58am
+End Time: 9:25am
+Duration: 85min
+Description: complete textBox and item form, understanding 
+the code with ai.
+###############################################
+
+###############################################
+Date: 28-Nov
+Start Time: 4:18pm
+End Time: 5:02pm
+Duration: 44min
+Description: understood summary(), float vs Decimal for prices, the
+if __name__ == '__main__' test block and how importing roomData.py works,
+why Button.draw() gets the mouse position (hover), and drawPanel();
+changed the SOFT color with ai; got the step 6 (search) plan with ai.
+###############################################
+
+###############################################
+Date: 29-Nov
+Start Time: 3:53pm
+End Time: 5:20pm
+Duration: 87min
+Description: understood the click-twice delete logic and getRowIndexAt();
+fixed bugs so search results show; built the 3D isometric room view with ai
+(projection, back-face culling, depth sorting, point-in-polygon clicks)
+and fixed my 3D bugs so the room is 3D from the start.
+###############################################
+
+###############################################
+Date: 29-Nov
+Start Time: 6:30pm
+End Time: 9:00pm
+Duration: 150min
+Description: added smooth rotation (arrow keys, drag to rotate, reset) with ai
+and learned onStep() and onMouseDrag(); removed unused 2D code; added item
+photos with background removal (rembg) and an items view in the room area;
+built the memory test game with ai (OpenCV + MediaPipe hand tracking,
+score, 30s timer, check/cross feedback); made text bold and easier to read.
+###############################################
+
+###############################################
+Date: 30-Nov
+Start Time: 9:10am
+End Time: 10:45am
+Duration: 95min
+Description: read and understood yesterday's code step by step with ai:
+3D coordinates (project / unproject / app.angle), drawing a box and which
+faces we can see, draw order and point-in-polygon clicks, how the whole room
+is drawn, rotation with onStep, photos and caching, and the items overlay.
+Simplified the code with ai: one side color, no arrow-key rotation,
+reset view to 0 degrees, items overlay without title and hints.
+###############################################
+
+###############################################
+Date: 1-Dec
+Start Time: 1:20pm
+End Time: 5:39pm
+Duration: 259min
+Description: understood the hand-tracking memory test code with ai and made it
+hand-only, then beautified the app: furniture textures, a new start screen
+(title, cats, colors), bigger text, a walking cat with 4 switchable cats, new
+check/cross pictures, and wrote today's ai prompts and citations.
+###############################################
+
+###############################################
+Date: 2-Dec
+Start Time: 1:00pm
+End Time: 2:00pm
+Duration: 60min
+Description: reading the code with AI
+###############################################
+
+
+###############################################
+Date: 2-Dec
+Start Time:8:00pm
+End Time: 9:23pm
+Duration: 83min
+Description: reading the code with AI
+###############################################
+
+###############################################
+Date: 3-Dec
+Start Time: 3:07pm
+End Time: 3:20pm
+Duration: 13min
+Description: made the window adapt to any screen size / full screen with ai
+(updateLayout, onResize); wrote the 2-minute video script with ai.
+###############################################
+
+###############################################
+Date: 3-Dec
+Start Time: 8:06pm
+End Time: 9:25pm
+Duration: 79min
+Description: read and understood the 3D room view and rotation with ai:
+the rotation formula (why -sin, y pointing down = clockwise), project
+(u - v / u + v = a 45 degree camera turn, squash by half, height),
+isoScale (world units -> pixels), depth and draw order. Rewrote project /
+unproject in 4 clear steps with ai; ai checked my code and found a typo bug
+(hasSelesction); talked about the hardest parts and algorithms in my code.
+###############################################

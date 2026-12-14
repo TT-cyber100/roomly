@@ -1,0 +1,81 @@
+Roomly
+your room, your space - a room management system.
+
+Roomly is a desktop app (Python + cmu_graphics) that keeps track of the
+things you own, organized by where they are in your room. Your room is shown
+as a 3D view that you can rotate, every piece of furniture holds
+its own items, and a hand-controlled mini game tests whether you remember
+where your things are.
+
+How to run:
+    pip install cmu-graphics Pillow opencv-python mediapipe
+    python3 main.py
+
+Libraries needed:
+    1.cmu-graphics, Pillow
+    2.opencv-python and mediapipe 
+    3.rembg (optional, large: pip install "rembg[cpu]")
+The room is saved automatically to roomData.json. The repository already
+contains a saved room (roomData.json + item_photos/), so the furniture and
+items appear as soon as you open the app.
+"Choose photo" opens the macOS file picker (it does nothing on other systems).
+
+###############################################
+Features List
+###############################################
+
+3D room view
+- The room and furniture are drawn in 3D
+- Drag the empty floor to rotate the room to any angle; "Reset" turns it
+  smoothly back to 0 degrees.
+- Drag a piece of furniture to move it (it always stays inside the room).
+- Click a piece of furniture to select it and show all of its items as photo
+  cards on top of the room.
+
+Furniture (left panel)
+- "+ Add furniture": add a new piece of furniture with a name.
+- "Rename": rename the selected furniture.
+- "Type >": change the kind of the selected furniture
+  (Bed -> Desk -> Wardrobe -> Bookshelf -> Storage box).
+- "Delete": delete the selected furniture.
+
+Items (right panel)
+- "+ Add item" / "Edit item": a form with name, category, quantity (- / +),
+  price, purchase date ("Today" button), notes and a photo.
+- "Choose photo": the photo is turned upright, shrunk, and its background is
+  removed, so the item looks like a sticker.
+- "Delete item": delete the selected item.
+- Click an item to see its details.
+
+Search
+- Type in the search box (top right) to find items by name, category, notes
+  or furniture name. Matching furniture is highlighted in the room and other
+  furniture is dimmed; the results list shows where each item is.
+
+Memory test (mini game)
+- Click "Memory test". Your items pop up one at a time on the left.
+- Use your HAND in front of the webcam. Pinch (thumb + index finger) to grab the item, move it onto the furniture
+  where it belongs (the furniture is highlighted), and open your fingers to
+  drop it.
+- Right: +10 points and a cat with a check sign; wrong: no points lost and a
+  cat with a cross sign (shown in the top-right corner of the room).
+- Big score and a 30-second timer on the right; "Play again" or
+  "Back to room" at the end.
+
+Walking cat
+- A hand-drawn cat walks back and forth at the bottom of the room screen,
+  with a 4-frame walking animation, and sometimes stops to rest.
+- Click the cat: it stops and a "Choose a cat" window shows thumbnails of
+  4 cats. Click one to switch cats; click outside to close.
+
+###############################################
+Grading Shortcuts
+###############################################
+
+- Room: Esc = close the items view -> clear the search -> back to the start
+  screen.
+- Search box: type to search, Enter = keep the results, Esc = clear.
+- Item form: Tab = next field, Enter = save, Esc = cancel.
+- Memory test: click memory botton at the left-top corner
+- click the walking cat: choose another cat to keep you company!
+
