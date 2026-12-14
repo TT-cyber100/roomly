@@ -1,0 +1,71 @@
+Place your citations here
+
+###############################################
+Source: OpenAI ChatGPT (image generation)
+Description: I used AI-generated title pictures.
+Files: images/title.png (the cut-paper "ROOMLY" title on the start screen)
+###############################################
+
+###############################################
+Source: OpenAI ChatGPT (image generation)
+Description: The walking cat animation frames are AI-generated (4 frames for
+each cat). The cat designs are based on the cat drawings from the
+Xiaohongshu picture below.
+Files: images/cats/01_gray/1.png - 4.png
+       images/cats/02_orange/1.png - 4.png
+       images/cats/03_star_eyes/1.png - 4.png
+       images/cats/04_cow/1.png - 4.png
+###############################################
+
+###############################################
+Source: OpenAI ChatGPT (image generation)
+Description: The cats holding a check sign / a cross sign, shown in the
+Memory test when an answer is right / wrong.
+Files: images/check.png, images/cross.png
+###############################################
+
+###############################################
+Source: Xiaohongshu, picture found online
+Post title: 摸猫 ("Petting cats")
+Author: [author name on Xiaohongshu]
+Link: https://xhslink.cn/o/3RKcf4wLwEn
+Description: The picture of many cats around the title on the start screen.
+Files: images/cats_frame.png
+###############################################
+
+###############################################
+Source: Anthropic Claude (generated with Python / PIL code)
+Description: The furniture texture pictures (bed, desk, wardrobe, bookshelf,
+storage box: top, front and side) are AI-generated with code.
+Files: images/furniture/*.png
+###############################################
+
+###############################################
+Source: Anthropic Claude
+Description: AI-written code is marked with "exempt code" comments in
+main.py, handTracker.py and photoTools.py. All prompts and responses are
+recorded in the ai_prompts folder.
+###############################################
+
+###############################################
+Source: OpenCV (opencv-python) - https://opencv.org
+Description: Reads the webcam pictures for the hand-controlled Memory test
+(handTracker.py).
+###############################################
+
+###############################################
+Source: Google MediaPipe Hand Landmarker - https://ai.google.dev/edge/mediapipe
+Description: Finds the hand and its 21 points in each camera picture
+(handTracker.py). The model file hand_landmarker.task is from Google MediaPipe.
+###############################################
+
+###############################################
+Source: rembg - https://github.com/danielgatis/rembg
+Description: Removes the background from item photos (photoTools.py).
+###############################################
+
+###############################################
+Source: Pillow (PIL) - https://python-pillow.org
+Description: Opens, resizes, flips and stretches pictures (item photos,
+furniture textures, walking cat).
+###############################################
